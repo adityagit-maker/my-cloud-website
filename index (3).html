@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Dhore - cloud ec2 instance.45</title>
+<style>
+  :root { --bg:#f5f8fc; --text:#0f1f3d; --muted:#4b5d80; --card:#ffffff; --line:#d5e0f0; --accent:#1667d9; --off:#b4c0d4; color-scheme:light; }
+  :root.dark { --bg:#0b1324; --text:#eef4ff; --muted:#a9bbdb; --card:#142038; --line:#263859; --accent:#5aa2ff; --off:#3a4a68; color-scheme:dark; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    min-height:100vh; display:flex; flex-direction:column;
+    background:var(--bg); color:var(--text);
+    font-family:"Segoe UI", system-ui, sans-serif; transition:background .3s, color .3s;
+  }
+  header {
+    display:flex; justify-content:space-between; align-items:center; gap:16px;
+    padding:16px 24px; background:var(--card); border-bottom:1px solid var(--line);
+  }
+  .mode { margin-top:28px; font-weight:700; }
+  .mode button { margin:12px 6px 0; min-width:100px; padding:14px 24px; font:inherit; font-size:1.1rem; border:2px solid var(--accent); border-radius:10px; background:transparent; color:var(--text); cursor:pointer; }
+  .mode button.active { background:var(--accent); color:#fff; }
+  main { flex:1; display:grid; place-items:center; padding:24px; text-align:center; }
+  .card {
+    width:min(100%, 680px); padding:56px 28px; background:var(--card);
+    border:1px solid var(--line); border-top:6px solid var(--accent); border-radius:16px;
+    box-shadow:0 12px 32px rgba(20, 60, 120, .15);
+  }
+  h1 { font-size:clamp(1.8rem, 6vw, 3rem); line-height:1.2; }
+  p { margin-top:16px; color:var(--muted); font-size:1.1rem; }
+  footer { padding:16px; text-align:center; color:var(--muted); }
+</style>
+</head>
+<body>
+  <header>
+    <strong>AWS EC2</strong>
+  </header>
+  <main>
+    <div class="card">
+      <h1>Aditya Dhore - cloud ec2 instance.45</h1>
+      <p>Welcome! This website is running on an Amazon EC2 instance.</p>
+      <div class="mode">
+        Dark Mode<br>
+        <button type="button" id="on">ON</button>
+        <button type="button" id="off" class="active">OFF</button>
+      </div>
+    </div>
+  </main>
+  <footer>Created by Aditya Dhore</footer>
+  <script>
+    const on = document.getElementById('on');
+    const off = document.getElementById('off');
+    function setDark(dark) {
+      document.documentElement.classList.toggle('dark', dark);
+      on.classList.toggle('active', dark);
+      off.classList.toggle('active', !dark);
+    }
+    on.addEventListener('click', () => setDark(true));
+    off.addEventListener('click', () => setDark(false));
+  </script>
+</body>
+</html>
